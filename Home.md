@@ -1,30 +1,29 @@
-# Unhooked SDK
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mikegorelikoff/unhooked-sdk/main/docs/assets/banner-dark.svg">
+    <img src="https://raw.githubusercontent.com/mikegorelikoff/unhooked-sdk/main/docs/assets/banner-light.svg" alt="Unhooked SDK" width="100%">
+  </picture>
+</p>
 
-**Turn a workflow prompt into an installable skill for AI agents.**
+# Unhooked SDK guide
 
-If you keep telling a coding agent how to reproduce a regression or review a change, turn that instruction into a skill. A skill tells the agent **when to act, what steps to follow, and what evidence to return**. Unhooked checks the draft and packages it for the agent framework you choose.
+Unhooked SDK turns work you describe in a prompt into an installable skill with step files and optional scripts. Use this guide to choose a target, export a package and check what it does.
 
-[Quickstart](Quickstart) · [Example skill](https://github.com/mikegorelikoff/unhooked-sdk/blob/main/examples/regression-check/SKILL.md) · [Watch the demo](Demo)
+## Start here
 
-![Unhooked SDK — turn a prompt into an installable skill](https://raw.githubusercontent.com/mikegorelikoff/unhooked-sdk/main/docs/assets/social-preview.png)
+| If you want to | Read |
+| --- | --- |
+| Install the SDK in a project and author a skill | [Quickstart](Quickstart) |
+| Inspect and run a real example | [Examples](Examples) |
+| Understand where the SDK ends and the host starts | [How it works](How-it-works) |
+| Get a quick answer about access or compatibility | [FAQ](FAQ) |
 
-## What goes in and what comes out
+## By area
 
-> Create a skill that investigates functional regressions. Have it write or run one focused test, compare expected and actual behavior, and report the evidence. Prepare an Agent Skills package.
+| Area | What it covers |
+| --- | --- |
+| [Skills and steps](Skills) | Reusable components, mandatory step contracts for current authoring, HX layout and scripts. |
+| [Verification](Verification) | Static checks, fresh-host cases, receipts and repeatability. |
+| [Recorded demo](Demo) | The earlier BMAD setup and a verified regression in fresh sessions. |
 
-**The output:** a skill draft, a validation report, and a package containing the instructions and their reference files. Browse the [sample skill](https://github.com/mikegorelikoff/unhooked-sdk/blob/main/examples/regression-check/SKILL.md) and the [evidence checklist](https://github.com/mikegorelikoff/unhooked-sdk/blob/main/examples/regression-check/references/evidence.md) to see what an output can look like.
-
-Unhooked prepares packages for **Agent Skills, BMAD, OpenSpec, and Spec Kit**. Package preparation and live execution are separate. After installation, the agent host decides how it finds and runs the skill.
-
-## Work from your agent chat
-
-1. **Describe** the workflow and the evidence you want back.
-2. **Check** the draft and fix missing or unsupported behavior.
-3. **Package** it for the framework you use.
-4. **Install and verify** it in a project you control.
-
-The SDK exposes the authoring tools through MCP (Model Context Protocol) for compatible agent hosts. The [recorded Codex demo](Demo) shows one verified BMAD setup and a separate regression run. See [How it works](How-it-works) for the output formats and what was verified.
-
-## Availability
-
-This public repository contains guides, examples, and demo media under [CC BY 4.0](https://github.com/mikegorelikoff/unhooked-sdk/blob/main/LICENSE). The SDK implementation and releases require separate access. If you already have access, follow the [prompt-only quickstart](Quickstart). Report documentation gaps through [GitHub Issues](https://github.com/mikegorelikoff/unhooked-sdk/issues/new/choose).
+The public guide includes examples and observed results. Use the installation instructions from the SDK revision you have access to. [Repository](https://github.com/mikegorelikoff/unhooked-sdk/blob/main/README.md)
